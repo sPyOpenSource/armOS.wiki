@@ -8,6 +8,7 @@ Welcome to this wiki!
 5. Apple M1
 
 # ARM
+Arm is the name of the architecture that is used by most of the processors in the world, which is based on the RISC design principle. Arm stands for Advanced RISC Machine, and it was originally developed by Acorn Computers, Apple, and VLSI Technology in the 1980s.
 
 ## CMSIS
 [CMSIS](https://www.arm.com/technologies/cmsis) stands for Common Microcontroller Software Interface Standard, which is a set of tools, APIs, frameworks, and workflows that help to simplify software development for microcontrollers based on Arm® Cortex® processors. CMSIS was created by Arm in collaboration with various silicon and software vendors, and is publicly developed on GitHub.
