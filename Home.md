@@ -1,5 +1,6 @@
-Welcome to the drone wiki!
-It is an [Arduino Due](https://www.arduino.cc/en/Guide/ArduinoDue) base drone project.
+Welcome to this wiki!
+#Projects
+An [Arduino Due](https://www.arduino.cc/en/Guide/ArduinoDue) base drone project.
 
 # ARM
 
