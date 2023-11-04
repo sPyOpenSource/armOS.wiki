@@ -10,6 +10,7 @@ Welcome to this wiki!
 # ARM
 
 ## CMSIS
+CMSIS stands for Common Microcontroller Software Interface Standard, which is a set of tools, APIs, frameworks, and workflows that help to simplify software development for microcontrollers based on Arm® Cortex® processors [1](https://www.arm.com/technologies/cmsis). CMSIS was created by Arm in collaboration with various silicon and software vendors, and is publicly developed on GitHub [2](https://www.keil.com/pack/doc/CMSIS/General/html/index.html).
 
 # MicroPython
 MicroPython is a lean and efficient implementation of the Python 3 programming language that is optimized to run on microcontrollers and in constrained environments. MicroPython includes a small subset of the Python standard library and supports modules for accessing low-level hardware.
