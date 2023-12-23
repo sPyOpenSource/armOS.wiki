@@ -2,19 +2,19 @@ Welcome to this wiki!
 
 # Tutorial
 1. (00-01):
-Semihosting - Minimal semihosted ARM Cortex-M "Hello World";
-HelloWorld - Enable STM32 USART to print trivial greetings;
-HelloWorld - Almost identical to the previous one but improved startup routines
+Minimal semihosted ARM Cortex-M "Hello World".
+Enable STM32 USART to print trivial greetings "Hello World.
+Almost identical to the previous one but improved startup routines.
 2. (02-04):
-ContextSwitch-1 - Basic switch between user and kernel mode;
-ContextSwitch-2 - System call is introduced as an effective method to return to kernel;
-Multitasking - Two user tasks are interatively switching
+Basic context switch between user and kernel mode.
+ContextSwitch - System call is introduced as an effective method to return to kernel.
+Multitasking - Two user tasks are interactively switching.
 3. (05-06):
 TimerInterrupt - Enable SysTick for future scheduler implementation;
-Preemptive - Basic preemptive scheduling
+Basic preemptive scheduling.
 4. (07-08):
-Threads - Implement user-level threads;
-CMSIS - Illustrate hardware abstraction layer (HAL) by introducing CMSIS
+Implement user-level threads.
+Illustrate hardware abstraction layer (HAL) by introducing CMSIS.
 
 # Projects
 1. An [Arduino Due](https://www.arduino.cc/en/Guide/ArduinoDue) base drone project.
