@@ -11,7 +11,7 @@ ContextSwitch - System call is introduced as an effective method to return to ke
 Multitasking - Two user tasks are interactively switching.
 3. (05-06):
 TimerInterrupt - Enable SysTick for future scheduler implementation;
-Basic preemptive scheduling.
+A basic preemptive scheduling.
 4. (07-08):
 Implement user-level threads.
 Illustrate hardware abstraction layer (HAL) by introducing CMSIS.
