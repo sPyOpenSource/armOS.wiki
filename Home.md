@@ -34,4 +34,4 @@ MicroPython is a lean and efficient implementation of the Python 3 programming l
 
 # Contribute
 
-Join us on: [Slack](https://app.slack.com/client/T8D6BRQVC/C8BL8R0SU) or [Git Server](http://s55969da3.adsl.online.nl/git/index.html#item/6)
+Join us on: [Discord](https://discord.gg/jeBfSkqKN9) or [Git Server](http://s55969da3.adsl.online.nl/git/index.html#item/6)
