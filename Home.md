@@ -13,7 +13,7 @@ Multitasking - Two user tasks are interactively switching.
 TimerInterrupt - Enable SysTick for future scheduler implementation;
 A basic preemptive scheduling.
 4. (07-08):
-Implement an user-level threads.
+Implement an user-level thread.
 Illustrate hardware abstraction layer (HAL) by introducing CMSIS.
 
 # Projects
