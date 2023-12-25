@@ -6,7 +6,7 @@ Minimal semihosted ARM Cortex-M "Hello World" OS.
 Enable STM32 USART to print trivial greetings "Hello World.
 Almost identical to the previous one but with improved startup routines.
 2. (02-04):
-Basic context switch between user and kernel mode.
+A basic context switching OS - between user and kernel mode.
 ContextSwitch - System call is introduced as an effective method to return to kernel.
 Multitasking - Two user tasks are interactively switching.
 3. (05-06):
