@@ -10,8 +10,8 @@ A basic context switching OS - between user and kernel mode.
 ContextSwitch - System call is introduced as an effective method to return to kernel.
 Multitasking - Two user tasks are interactively switching.
 3. (05-06):
-TimerInterrupt - Enable SysTick for future scheduler implementation;
-A basic preemptive scheduling.
+TimerInterrupt for enabling SysTick for future scheduler implementation.
+A basic preemptive scheduling for context switching.
 4. (07-08):
 Implement an user-level thread.
 Illustrate hardware abstraction layer (HAL) by introducing CMSIS.
