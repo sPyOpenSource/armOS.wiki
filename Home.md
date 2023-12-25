@@ -13,8 +13,8 @@ Multitasking - Two user tasks are interactively switching.
 TimerInterrupt for enabling SysTick for future scheduler implementation.
 A basic preemptive scheduling for context switching.
 4. (07-08):
-Implement an user-level thread.
-Illustrate hardware abstraction layer (HAL) by introducing CMSIS.
+Implementing an user-level thread.
+Illustrate a hardware abstraction layer (HAL) by introducing CMSIS.
 
 # Projects
 1. [Arduino Due](https://www.arduino.cc/en/Guide/ArduinoDue) base drone project.
