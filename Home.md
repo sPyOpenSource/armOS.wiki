@@ -3,7 +3,7 @@ Welcome to this wiki!
 # Tutorial
 1. (00-01):
 A minimal semihosted ARM Cortex-M "Hello World" OS.
-Enable STM32 USART to print trivial greetings "Hello World.
+Enable USART to print trivial greetings "Hello World.
 Almost identical to the previous one but with improved startup routines.
 2. (02-04):
 A basic context switching OS - between user and kernel mode.
