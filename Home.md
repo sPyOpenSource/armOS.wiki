@@ -7,8 +7,8 @@ Enable USART to print trivial greetings "Hello World".
 Almost identical to the previous one but with improved startup routines.
 2. (02-04):
 A basic context switching OS - between user and kernel mode.
-ContextSwitch - System call is introduced as an effective method to return to kernel.
-Multitasking - Two user tasks are interactively switching.
+Context Switch with System call. It is introduced as an effective method to return to kernel.
+Multitasking, where two user tasks are interactively switched.
 3. (05-06):
 TimerInterrupt for enabling SysTick for future scheduler implementation.
 A basic preemptive scheduling for context switching.
