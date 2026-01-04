@@ -81,4 +81,4 @@ variable/target name and knowing what gcc arguments suit your target!
 ## STEP 5
 Congratulations!
 
-Now, you can try the "Available commands" in this README.
+Now, you can follow the README of this project.
