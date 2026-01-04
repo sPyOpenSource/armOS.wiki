@@ -17,7 +17,7 @@ Implementing an user-level thread.
 Illustrate a hardware abstraction layer (HAL) by introducing CMSIS.
 
 # Projects
-1. [Arduino Due](https://www.arduino.cc/en/Guide/ArduinoDue) base drone project.
+1. [Arduino Due](https://www.arduino.cc/en/Guide/ArduinoDue) drone project.
 2. [iPod](https://en.wikipedia.org/wiki/IPod) Linux
 3. [PSoC](https://en.wikipedia.org/wiki/PSoC) FreeSoC2
 4. [Raspberry Pi](https://en.wikipedia.org/wiki/Raspberry_Pi)
