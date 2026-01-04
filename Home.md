@@ -19,9 +19,9 @@ Illustrate a hardware abstraction layer (HAL) by introducing CMSIS.
 # Projects
 1. [Arduino Due](https://www.arduino.cc/en/Guide/ArduinoDue) base drone project.
 2. [iPod](https://en.wikipedia.org/wiki/IPod) Linux
-3. [PSoC](https://en.wikipedia.org/wiki/PSoC)
+3. [PSoC](https://en.wikipedia.org/wiki/PSoC) FreeSoC2
 4. [Raspberry Pi](https://en.wikipedia.org/wiki/Raspberry_Pi)
-5. [Apple M1](https://en.wikipedia.org/wiki/Apple_M1)
+5. [Apple M1](https://en.wikipedia.org/wiki/Apple_M1) m1n1
 
 # ARM
 Arm is the name of the architecture that is used by most of the processors in the world, which is based on the RISC design principle. Arm stands for Advanced RISC Machine, and it was originally developed by Acorn Computers, Apple, and VLSI Technology in the 1980s.
