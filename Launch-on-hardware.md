@@ -1,4 +1,4 @@
-# Launch the kernel on real hardware:
+# Launch the kernel on hardware:
 ## STEP 1
 Select a target name for your device, such as `f429disco`.
 
